@@ -1,0 +1,198 @@
+object Form1: TForm1
+  Left = 718
+  Height = 1000
+  Top = 0
+  Width = 1202
+  Caption = 'Form1'
+  ClientHeight = 1000
+  ClientWidth = 1202
+  Position = poScreenCenter
+  LCLVersion = '4.4.0.0'
+  object Image1: TImage
+    Left = 139
+    Height = 90
+    Top = 96
+    Width = 90
+  end
+  object Image2: TImage
+    Left = 352
+    Height = 90
+    Top = 96
+    Width = 90
+  end
+  object BtnCarregar: TButton
+    Left = 256
+    Height = 30
+    Top = 181
+    Width = 75
+    Caption = 'Carregar'
+    TabOrder = 0
+    OnClick = BtnCarregarClick
+  end
+  object BtnInverter: TButton
+    Left = 139
+    Height = 30
+    Top = 256
+    Width = 75
+    Caption = 'Inverter'
+    TabOrder = 1
+    OnClick = BtnInverterClick
+  end
+  object BtnSobel: TButton
+    Left = 139
+    Height = 30
+    Top = 299
+    Width = 75
+    Caption = 'Sobel'
+    TabOrder = 2
+    OnClick = BtnSobelClick
+  end
+  object EditLimiar: TEdit
+    Left = 274
+    Height = 23
+    Top = 374
+    Width = 80
+    TabOrder = 3
+    Text = '127'
+    OnChange = EditLimiarChange
+  end
+  object BtnBinarizar: TButton
+    Left = 139
+    Height = 30
+    Top = 341
+    Width = 75
+    Caption = 'Binarizar'
+    TabOrder = 4
+    OnClick = BtnBinarizarClick
+  end
+  object BtnLimiar: TButton
+    Left = 139
+    Height = 30
+    Top = 384
+    Width = 75
+    Caption = 'Limiar'
+    TabOrder = 5
+    OnClick = BtnLimiarClick
+  end
+  object BtnLaplaciano: TButton
+    Left = 360
+    Height = 30
+    Top = 256
+    Width = 81
+    Caption = 'Laplaciano'
+    TabOrder = 6
+    OnClick = BtnLaplacianoClick
+  end
+  object BtnRuido: TButton
+    Left = 235
+    Height = 30
+    Top = 128
+    Width = 113
+    Caption = 'Gerar Ruído (10%)'
+    TabOrder = 7
+    OnClick = BtnRuidoClick
+  end
+  object BtnMedia: TButton
+    Left = 360
+    Height = 30
+    Top = 296
+    Width = 81
+    Caption = 'Filtro Média'
+    TabOrder = 8
+    OnClick = BtnMediaClick
+  end
+  object BtnMediana: TButton
+    Left = 360
+    Height = 30
+    Top = 341
+    Width = 81
+    Caption = 'Filtro Mediana'
+    TabOrder = 9
+    OnClick = BtnMedianaClick
+  end
+  object BtnEqualizar: TButton
+    Left = 361
+    Height = 30
+    Top = 384
+    Width = 81
+    Caption = 'Equalizar'
+    TabOrder = 10
+    OnClick = BtnEqualizarClick
+  end
+  object BtnEscala: TButton
+    Left = 216
+    Height = 30
+    Top = 256
+    Width = 107
+    Caption = 'Escala Dinâmica'
+    TabOrder = 11
+    OnClick = BtnEscalaClick
+  end
+  object EditC: TEdit
+    Left = 274
+    Height = 23
+    Top = 336
+    Width = 80
+    TabOrder = 12
+    Text = '1'
+    OnChange = EditCChange
+  end
+  object EditGama: TEdit
+    Left = 274
+    Height = 23
+    Top = 304
+    Width = 80
+    TabOrder = 13
+    Text = '0.5'
+    OnChange = EditCChange
+  end
+  object Label1: TLabel
+    Left = 139
+    Height = 15
+    Top = 69
+    Width = 106
+    Caption = 'Imagem de Entrada:'
+  end
+  object Label2: TLabel
+    Left = 352
+    Height = 15
+    Top = 69
+    Width = 91
+    Caption = 'Imagem de Saída'
+    OnClick = Label2Click
+  end
+  object Edit1: TEdit
+    Left = 136
+    Height = 23
+    Top = 216
+    Width = 80
+    TabOrder = 14
+    Text = 'Funções:'
+    OnChange = Edit1Change
+  end
+  object Label3: TLabel
+    Left = 226
+    Height = 15
+    Top = 304
+    Width = 34
+    Caption = 'Gama:'
+  end
+  object Label4: TLabel
+    Left = 226
+    Height = 15
+    Top = 374
+    Width = 36
+    Caption = 'Limiar:'
+  end
+  object Label5: TLabel
+    Left = 237
+    Height = 15
+    Top = 342
+    Width = 11
+    Caption = 'C:'
+  end
+  object OpenDialog1: TOpenDialog
+    Left = 480
+    Top = 117
+  end
+end
